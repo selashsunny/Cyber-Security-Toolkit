@@ -1234,7 +1234,7 @@ banner() {
       idx=$((idx+1))
     done
     box_center ""
-    box_center "${C}◆${N}  ${B}${W}CYBERTOOLKIT${N}  ${S}v$VERSION${N}  ${S}·${N}  ${D}Cybersecurity Tool Launcher${N}  ${C}◆${N}"
+    box_center "${C}◆${N}  ${B}${W}CYBERTOOLKIT${N}  ${S}v$VERSION${N}  ${S}·${N}  ${D}Toolkit Created By Selash Sunny${N}  ${C}◆${N}"
     box_center "${B}${W}$TOTAL${N} ${S}tools across${N} ${B}${W}${#CATS[@]}${N} ${S}categories  ·  Authorized Use Only${N}"
   else
     box_center "${C}◆${N}  ${B}${C}C Y B E R T O O L K I T${N}  ${C}◆${N}"
