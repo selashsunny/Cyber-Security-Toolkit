@@ -11,7 +11,7 @@
 │        █   ▄   █   █   █ █     █  █▄   █   █   █ █   █ █     █ ▀█▄  █    █           │
 │        ▀███▀   █   ████▀ █████ █   █   █   ▀███▀ ▀███▀ █████ █   █ ███   █           │
 │                                                                                      │
-│                  ◆  CYBERTOOLKIT  v1.1.0  ·  Cybersecurity Tool Launcher  ◆          │
+│                  ◆  CYBERTOOLKIT  v1.1.0  · Toolkit Created By Selash Sunny  ◆      │
 │                     700+ tools across 33 categories  ·  Authorized Use Only          │
 ╰──────────────────────────────────────────────────────────────────────────────────────╯
 ```
