@@ -83,8 +83,8 @@
 ### Linux (Kali / Debian / Ubuntu) & macOS
 
 ```bash
-git clone https://github.com/<your-username>/cybertoolkit.git
-cd cybertoolkit
+git clone https://github.com/selashsunny/Cyber-Security-Toolkit.git
+cd Cyber-Security-Toolkit
 chmod +x run.sh
 ./run.sh
 ```
